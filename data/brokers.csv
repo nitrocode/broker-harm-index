@@ -1,0 +1,41 @@
+broker,difficulty_30,breadth_20,responsiveness_15,persistence_15,transparency_10,reach_10,harm_index_0_100,no_way_out,dimensions_scored,evidence,source
+CheckThem,10,,10,,10,,100,yes,3,Site is parked. Support email bounced 11 of 11. No route exists.,"Playbook: CheckThem; tracker: no route - site dead, 11 rows"
+PrivateEye,10,,10,,10,,100,yes,3,Opt-out and privacy links are dead (404). Search redirects to PeopleFinders.,"Playbook: PrivateEye; tracker: no record found, 1 row"
+TruePeopleSearch.net,10,,9,,10,,97,yes,3,"Site down 3 days (502, then Cloudflare 522). No route exists.",Playbook: TruePeopleSearch.net; tracker: blocked - site down (522)
+Facecheck,9,9,,,10,10,93,no,4,Removal demands an ID photo. Never submitted.,"Playbook: Facecheck, PimEyes, Searchbug, Archives"
+PimEyes,9,9,,,10,10,93,no,4,Removal demands a photo ID and a face match. Never submitted.,"Playbook: Facecheck, PimEyes, Searchbug, Archives"
+Searchbug,9,7,,,10,10,87,no,4,Removal demands a card number. Never submitted.,"Playbook: Facecheck, PimEyes, Searchbug, Archives"
+PeopleByName,10,6,8,,9,10,86,yes,5,"Removal form needs a Record ID. No record is indexed, so no ID exists.",Playbook: PeopleByName; tracker: submitted via contact form - no reply
+VoterRecords,10,7,6,,9,10,85,yes,5,No channel removes public records. The Do Not Sell toggle removes nothing.,Playbook: VoterRecords; tracker: toggle on - limited
+Archives,9,6,,,10,10,84,no,4,Removal needs a free-trial signup with a card. Never submitted.,"Playbook: Facecheck, PimEyes, Searchbug, Archives"
+Intelius,7,8,9,5,7,10,75,no,6,Email bounced or blocked. Email covers account data only. Listing needs the suppression tool.,"Playbook: Intelius, TruthFinder, PeopleConnect; tracker: bounced 11 of 11"
+BeenVerified,7,8,8,5,8,10,74,no,6,Cold email always returns the same form redirect. Form allows one opt-out per email.,"Playbook: BeenVerified; tracker: 12 no record, 8 authorization letters sent"
+Peoplefinders,7,8,5,5,9,10,71,no,6,Single-use voucher links die on reload. Form demands the street address to hide.,Playbook: Peoplefinders; dark-patterns-testimony.md
+ZoomInfo,8,7,9,5,8,4,71,no,6,Turnstile failed 8 times in cloud browsers. Privacy inbox is not monitored.,"Playbook: ZoomInfo; tracker: blocked - needs human verification, 10 rows"
+Spokeo,5,8,4,10,8,10,70,no,6,Removes from display only. A removed record reappeared with two profiles.,"Playbook: Spokeo; tracker: removed from display, then reappeared"
+Instant Checkmate,5,8,8,5,6,10,66,no,6,Letter sent. No reply. Listing may need the PeopleConnect suppression tool.,"Playbook: Instant Checkmate; tracker: sent 11, no reply"
+Arrests.org,5,7,8,5,7,10,66,no,6,Old privacy email bounced 11 of 11. Email covers account data only.,"Playbook: Arrests.org; tracker: bounced 11, sent 12"
+Information.com,5,8,8,5,5,10,66,no,6,Letter sent. No reply.,"Playbook: Information.com; tracker: sent 12, no reply"
+FastPeopleSearch,6,8,5,5,6,10,65,no,6,Form needs phone and birth date. Site allows 3 submissions per day.,"Playbook: FastPeopleSearch; tracker: deleted - confirmed 1, no record 2"
+Private Records,5,7,8,5,5,10,64,no,6,Letter sent. No reply.,"Playbook: Private Records; tracker: sent 11, no reply"
+CheckPeople,5,7,8,5,5,10,64,no,6,Letter sent. No reply. Site pushes a form that needs a birth date.,"Playbook: CheckPeople; tracker: sent 12, no reply"
+TruePeopleSearch.com,6,8,4,5,6,10,64,no,6,Two-stage form. Links die in 24 hours. Outcomes arrived for all 11 people.,"Playbook: TruePeopleSearch.com; tracker: removed 3, no record 4, rejected 4"
+Social Catfish,5,7,7,5,5,10,62,no,6,Letter sent. Only 1 of 11 got a ticket receipt.,"Playbook: Social Catfish; tracker: sent 12, 1 ticket receipt"
+FamilyTreeNow,5,8,5,5,5,10,61,no,6,Form with hCaptcha grids. Outcomes arrived for some. Four are still waiting.,"Playbook: FamilyTreeNow; tracker: no record 3, 4 outcomes waiting"
+Ancestry,6,6,7,5,6,7,61,no,6,Privacy Center form made a ticket. Promised reply never arrived. Support email is dead.,"Playbook: Ancestry; tracker: submitted 1, chase bounced"
+Whitepages,5,8,4,5,4,10,59,no,6,Letter sent. Ticket says under review. Old legal inbox is closed for removals.,"Playbook: Whitepages; tracker: sent 12, tickets issued"
+MyLife,5,8,2,5,4,10,56,no,6,Letter route worked. Deletions confirmed for 7 people. Site may demand a phone call.,"Playbook: MyLife; tracker: deleted - confirmed, 7 rows"
+Unmask,6,8,3,0,6,10,54,no,6,Suppression tool fails when the record shows no birth date. Email follow-up got expungement.,"Playbook: Unmask; tracker: removed 1, link verified dead"
+Acxiom,5,5,8,5,5,4,54,no,6,Letter sent. No reply.,"Playbook: Acxiom; tracker: sent 12, no reply"
+CourtRecords.us,5,7,3,5,3,10,54,no,6,Letter sent. All 11 receipts arrived. Requests are under review.,"Playbook: CourtRecords.us; tracker: receipts arrived, under review"
+SearchQuarry,5,7,3,5,3,10,54,no,6,Letter sent. Receipt arrived. Request is under review.,"Playbook: SearchQuarry; tracker: receipt arrived, under review"
+PeoplefindersDaaS,5,5,8,5,5,4,54,no,6,Letter sent. No reply.,"Playbook: PeoplefindersDaaS; tracker: sent 13, no reply"
+NICTUSA,5,7,4,0,6,10,51,no,6,Form plus email link. Link email never arrived once. One listing returned 410 (gone).,"Playbook: NICTUSA and Clustal; tracker: done 1, link still missing 1"
+Classmates,6,5,3,5,3,7,50,no,6,Form needs no account. Verification email arrived. Processing takes 45 days.,"Playbook: Classmates; tracker: submitted 1, verification code issued"
+PropertyRecs,4,6,2,5,3,10,48,no,6,Portal plus reCAPTCHA. Page said Success: Information Removed.,Playbook: PropertyRecs; tracker: removed - Success: Information Removed
+UNPAN,3,6,2,5,3,10,44,no,6,Form plus verification email. Profile found and removed. Receipt arrived.,"Playbook: UNPAN; tracker: removed, receipt arrived"
+ThisNation,3,6,2,5,3,10,44,no,6,Form plus follow-up email. Record found and removed.,Playbook: ThisNation and EveryJoe; tracker: removed
+LicenseData,0,3,9,,8,10,44,no,5,No license holders exist for anyone. Every email demands a listing URL that does not exist.,"Playbook: LicenseData; tracker: bounced 11, sent 12"
+FamilySearch,4,5,3,,3,7,43,no,5,TrustArc form plus verification link. No record found. Response within 30 days.,Playbook: FamilySearch; tracker: submitted - verified 1
+DeepSync,4,5,4,5,3,4,43,no,6,Form at privacy.deepsync.com. Request ID issued. Processing takes 15 business days.,Playbook: DeepSync; tracker: form submitted 5
+ArrestFacts,0,3,8,,8,10,42,no,5,No record found on the successor site. Old privacy email bounced 11 of 11.,Playbook: ArrestFacts; tracker: no record found 11
