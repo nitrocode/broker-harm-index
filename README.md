@@ -1,15 +1,17 @@
 # Broker Harm Index
 
-How hard is it to get out? We rank brokers by harm. Scores come from real opt-out runs in December 2026. Higher means worse.
+How hard is it to get out? We grade brokers by opt-out evidence. Grade score runs 0 to 100. Higher is better. All 40 scored brokers grade F. Average grade score is 33.5.
 
-- `index.md` — the site, ranked cards, full registry search
-- `data/brokers.csv` — 40 scored brokers, evidence, source, last verified
-- `data/brokers-all.csv` — all 1,080 registry brokers
-- `methodology.md` — scoring rules
+Goals: compile all brokers, opt out from all of them, and work with government for one-request deletion law.
+
+- `index.md` — the site: ranked cards, full registry search, FAQ
+- `_data/brokers.yaml` — all 1,081 brokers. This file is the source of truth. JSON and CSV files are generated.
+- `data/brokers.csv` — 40 scored brokers, generated view
+- `data/brokers-all.csv` — all brokers, generated view
+- `methodology.md` — grading rules
 - `testimony-one-pager.md` — one-page exhibit
+- `CONTRIBUTING.md` — how to add a broker or evidence
 
-Average score: 66.5. Nine brokers have no working opt-out. Unscored does not mean safe.
-
-Add a broker only with real evidence. Never add personal data, listing URLs, or ticket numbers.
+Nine brokers have no working opt-out. Unscored does not mean safe.
 
 License: MIT.

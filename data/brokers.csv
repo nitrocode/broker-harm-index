@@ -1,41 +1,41 @@
-broker,difficulty_30,breadth_20,responsiveness_15,persistence_15,transparency_10,reach_10,harm_index_0_100,no_way_out,dimensions_scored,evidence,source_url,last_verified
-CheckThem,10,,10,,10,,100,yes,3,Site parked. Email bounced 11 of 11. No route.,https://checkthem.com,2026-12-06
-PrivateEye,10,,10,,10,,100,yes,3,Opt-out links dead. Search redirects away.,https://www.privateeye.com/,2026-12-06
-TruePeopleSearch.net,10,,9,,10,,97,yes,3,Site down for days. No route.,https://truepeoplesearch.net/,2026-12-06
-Facecheck,9,9,,,10,10,93,no,4,Removal demands an ID photo. Never submitted.,https://facecheck.id,2026-12-06
-PimEyes,9,9,,,10,10,93,no,4,Removal demands ID and face match. Never submitted.,https://pimeyes.com,2026-12-06
-Searchbug,9,7,,,10,10,87,no,4,Removal demands a card number. Never submitted.,https://www.searchbug.com/,2026-12-06
-PeopleByName,10,6,8,,9,10,86,yes,5,Form needs a Record ID. No record is indexed.,http://www.peoplebyname.com/,2026-12-06
-VoterRecords,10,7,6,,9,10,85,yes,5,No channel removes public records.,https://voterrecords.com/,2026-12-06
-Archives,9,6,,,10,10,84,no,4,Removal needs trial signup with a card.,https://archives.com,2026-12-06
-BeenVerified,7,8,9,5,8,10,76,no,6,Email gets a form redirect. Signed emails await human reply. One listing still live Dec 9.,https://www.beenverified.com/svc/optout/search/optouts,2026-12-17
-Intelius,7,8,9,5,7,10,75,no,6,Email blocked. Listing needs suppression tool. Pilot found no record. Brands unconfirmed.,https://www.intelius.com,2026-12-13
-ZoomInfo,8,7,9,5,8,4,71,no,6,Human check failed many times. Privacy inbox unmonitored.,https://www.zoominfo.com,2026-12-06
-SearchQuarry,7,7,8,5,6,10,71,no,6,Email route closed Dec 7. Redirects to another form.,https://searchquarry.com,2026-12-07
-Peoplefinders,7,8,4,5,9,10,70,no,6,Single-use links die on reload. Form demands street address.,https://www.peoplefinders.com,2026-12-06
-Spokeo,5,8,3,10,8,10,69,no,6,Display removal only. One removed record returned. Latest case removed Dec 8.,https://www.spokeo.com,2026-12-08
-Whitepages,7,8,5,5,7,10,69,no,6,One listing verified gone. Four cases hit a template bar Dec 15.,https://www.whitepages.com,2026-12-15
-FamilyTreeNow,6,8,7,5,5,10,67,no,6,Some outcomes arrived. Four wait. Four blocked by state.,https://www.familytreenow.com,2026-12-11
-Instant Checkmate,5,8,8,5,6,10,66,no,6,Email sent. No reply. Listing may need suppression tool.,https://www.instantcheckmate.com,2026-12-13
-Arrests.org,5,7,8,5,7,10,66,no,6,Old email bounced. Email covers account data only.,https://pennsylvaniaarrests.org,2026-12-06
-FastPeopleSearch,6,8,4,5,6,10,64,no,6,Three submissions per day. Two no-record outcomes Dec 13. One in progress.,https://www.fastpeoplesearch.com,2026-12-13
-TruePeopleSearch.com,6,8,4,5,6,10,64,no,6,Two-stage form. Links die in 24 hours.,https://truepeoplesearch.com,2026-12-06
-NICTUSA,5,7,7,5,6,10,63,no,6,Removal link email never arrived. Contact form sent Dec 11. No reply.,https://nictusa.com,2026-12-12
-Private Records,6,7,5,5,6,10,63,no,6,Email closed. Form needs birth date. Two no-record outcomes.,,2026-12-15
-Ancestry,6,6,8,5,6,7,63,no,6,Ticket made. Promised reply never arrived. Support email dead.,https://ancestry.com,2026-12-13
-Social Catfish,5,7,7,5,5,10,62,no,6,Email sent. One ticket receipt only.,https://socialcatfish.com,2026-12-06
-CheckPeople,6,7,5,5,5,10,62,no,6,Pilot found no record. Other emails await reply. Form needs birth date.,https://www.checkpeople.com,2026-12-12
-CourtRecords.us,6,7,2,5,5,10,58,no,6,Many cases closed Dec 14. Agent deletion was direct-only in one state.,https://courtrecords.us,2026-12-15
-UnMask,6,8,4,0,8,10,58,no,6,All 12 expunged. Stated route ignored. Follow-up email required.,https://unmask.com,2026-12-15
-MyLife,5,8,2,5,4,10,56,no,6,Email route worked. Seven deletions confirmed.,https://www.mylife.com,2026-12-06
-Classmates,6,5,5,5,5,7,55,no,6,No membership located. It asks for locator details.,https://www.classmates.com/,2026-12-15
-Acxiom,5,5,8,5,5,4,54,no,6,Email sent. No reply.,https://www.acxiom.com,2026-12-13
-PeoplefindersDaaS,5,5,8,5,5,4,54,no,6,Email sent. No reply.,,2026-12-06
-Information.com,5,8,2,0,5,10,49,no,6,Removed 10 of 12 people. Two cases pending. One page verified gone.,https://information.com,2026-12-15
-PropertyRecs,4,6,2,5,3,10,48,no,6,Portal removed the record. Receipt shown.,https://www.propertyrecs.com/,2026-12-06
-LicenseData,0,3,10,,8,10,46,no,5,No listings found. Every email demands a listing URL.,https://licensedata.org,2026-12-06
-UNPAN,3,6,2,5,3,10,44,no,6,Form found and removed the profile.,https://unpan.org,2026-12-06
-ThisNation,3,6,2,5,3,10,44,no,6,Form and email removed the record.,https://thisnation.com,2026-12-06
-FamilySearch,4,5,3,,3,7,43,no,5,Form plus verification link. No record found.,https://www.familysearch.org/en/united-states/,2026-12-06
-DeepSync,4,5,4,5,3,4,43,no,6,Form issued a request ID. Processing takes 15 business days.,https://deepsync.com,2026-12-06
-ArrestFacts,0,3,8,,8,10,42,no,5,No record on successor site. Old email bounced.,https://arrestfacts.com,2026-12-06
+broker,grade,grade_score,harm_index,no_way_out,difficulty,breadth,responsiveness,persistence,transparency,reach,evidence,website,discovered_via,search_visible,email_scope,last_verified
+CheckThem,F,0,100,True,10,,10,,10,,Site parked. Email bounced 11 of 11. No route.,https://checkthem.com,Manual opt-out run (priority list); PersProtect list,unknown,unknown,2026-12-06
+PrivateEye,F,0,100,True,10,,10,,10,,Opt-out links dead. Search redirects away.,https://www.privateeye.com/,Manual opt-out run (priority list); BADBOOL list; Optery list; cvs0 list,unknown,unknown,2026-12-06
+TruePeopleSearch.net,F,3,97,True,10,,9,,10,,Site down for days. No route.,https://truepeoplesearch.net/,Manual opt-out run (priority list); BADBOOL list; Bazzell / SimpleOptOut list; Optery list; cvs0 list,unknown,unknown,2026-12-06
+Facecheck,F,7,93,False,9,9,,,10,10,Removal demands an ID photo. Never submitted.,facecheck.id,Manual opt-out run (priority list); BADBOOL list; Optery list; cvs0 list,unknown,unknown,2026-12-06
+PimEyes,F,7,93,False,9,9,,,10,10,Removal demands ID and face match. Never submitted.,pimeyes.com,Manual opt-out run (priority list); BADBOOL list; cvs0 list,unknown,unknown,2026-12-06
+Searchbug,F,13,87,False,9,7,,,10,10,Removal demands a card number. Never submitted.,https://www.searchbug.com/,Manual opt-out run (priority list); BADBOOL list; Bazzell / SimpleOptOut list; Optery list; cvs0 list,unknown,unknown,2026-12-06
+PeopleByName,F,14,86,True,10,6,8,,9,10,Form needs a Record ID. No record is indexed.,http://www.peoplebyname.com/,Manual opt-out run (priority list); BADBOOL list; Bazzell / SimpleOptOut list; Optery list; cvs0 list,unknown,unknown,2026-12-06
+VoterRecords,F,15,85,True,10,7,6,,9,10,No channel removes public records.,https://voterrecords.com/,Manual opt-out run (priority list); BADBOOL list; Bazzell / SimpleOptOut list; Optery list; cvs0 list,unknown,unknown,2026-12-06
+Archives,F,16,84,False,9,6,,,10,10,Removal needs trial signup with a card.,archives.com,Manual opt-out run (priority list); BADBOOL list; cvs0 list,unknown,unknown,2026-12-06
+BeenVerified,F,24,76,False,7,8,9,5,8,10,Email gets a form redirect. Signed emails await human reply. One listing still live Dec 9.,beenverified.com,Manual opt-out run (priority list),yes,unique email per opt-out,2026-12-17
+Intelius,F,25,75,False,7,8,9,5,7,10,Email blocked. Listing needs suppression tool. Pilot found no record. Brands unconfirmed.,intelius.com,Manual opt-out run (priority list),yes,unknown,2026-12-13
+SearchQuarry,F,29,71,False,7,7,8,5,6,10,Email route closed Dec 7. Redirects to another form.,https://searchquarry.com,Manual opt-out run (priority list); BADBOOL list; Bazzell / SimpleOptOut list; Optery list; PersProtect list; cvs0 list,unknown,unknown,2026-12-07
+ZoomInfo,F,29,71,False,8,7,9,5,8,4,Human check failed many times. Privacy inbox unmonitored.,zoominfo.com,Manual opt-out run (priority list),yes,unknown,2026-12-06
+Peoplefinders,F,30,70,False,7,8,4,5,9,10,Single-use links die on reload. Form demands street address.,peoplefinders.com,Manual opt-out run (priority list),yes,unknown,2026-12-06
+Spokeo,F,31,69,False,5,8,3,10,8,10,Display removal only. One removed record returned. Latest case removed Dec 8.,spokeo.com,Manual opt-out run (priority list),yes,unknown,2026-12-08
+Whitepages,F,31,69,False,7,8,5,5,7,10,One listing verified gone. Four cases hit a template bar Dec 15.,411.com,Manual opt-out run (priority list); Optery list; cvs0 list,yes,unknown,2026-12-15
+FamilyTreeNow,F,33,67,False,6,8,7,5,5,10,Some outcomes arrived. Four wait. Four blocked by state.,familytreenow.com,Manual opt-out run (priority list),yes,unknown,2026-12-11
+Arrests.org,F,34,66,False,5,7,8,5,7,10,Old email bounced. Email covers account data only.,https://pennsylvaniaarrests.org,Manual opt-out run (priority list); Optery list; PersProtect list; cvs0 list,unknown,unknown,2026-12-06
+Instant Checkmate,F,34,66,False,5,8,8,5,6,10,Email sent. No reply. Listing may need suppression tool.,instantcheckmate.com,Manual opt-out run (priority list),yes,unknown,2026-12-13
+FastPeopleSearch,F,36,64,False,6,8,4,5,6,10,Three submissions per day. Two no-record outcomes Dec 13. One in progress.,https://fastpeoplesearch.io/,Manual opt-out run (priority list); Optery list; cvs0 list,yes,unknown,2026-12-13
+TruePeopleSearch.com,F,36,64,False,6,8,4,5,6,10,Two-stage form. Links die in 24 hours.,https://truepeoplesearch.com,Manual opt-out run (priority list),yes,unknown,2026-12-06
+Ancestry,F,37,63,False,6,6,8,5,6,7,Ticket made. Promised reply never arrived. Support email dead.,ancestry.com,Manual opt-out run (priority list); BADBOOL list; cvs0 list,unknown,unknown,2026-12-13
+NICTUSA,F,37,63,False,5,7,7,5,6,10,Removal link email never arrived. Contact form sent Dec 11. No reply.,nictusa.com,Manual opt-out run (priority list),yes,unknown,2026-12-12
+Private Records,F,37,63,False,6,7,5,5,6,10,Email closed. Form needs birth date. Two no-record outcomes.,,Manual opt-out run (priority list),yes,unknown,2026-12-15
+CheckPeople,F,38,62,False,6,7,5,5,5,10,Pilot found no record. Other emails await reply. Form needs birth date.,checkpeople.com,Manual opt-out run (priority list),yes,unknown,2026-12-12
+Social Catfish,F,38,62,False,5,7,7,5,5,10,Email sent. One ticket receipt only.,socialcatfish.com,Manual opt-out run (priority list),yes,unknown,2026-12-06
+CourtRecords.us,F,42,58,False,6,7,2,5,5,10,Many cases closed Dec 14. Agent deletion was direct-only in one state.,https://massachusettscourtrecords.us,Manual opt-out run (priority list); Optery list; PersProtect list; cvs0 list,yes,unknown,2026-12-15
+UnMask,F,42,58,False,6,8,4,0,8,10,All 12 expunged. Stated route ignored. Follow-up email required.,unmask.com,Manual opt-out run (priority list),yes,unknown,2026-12-15
+MyLife,F,44,56,False,5,8,2,5,4,10,Email route worked. Seven deletions confirmed.,mylife.com,Manual opt-out run (priority list),yes,unknown,2026-12-06
+Classmates,F,45,55,False,6,5,5,5,5,7,No membership located. It asks for locator details.,https://www.classmates.com/,Manual opt-out run (priority list); BADBOOL list; Optery list; PersProtect list; cvs0 list,unknown,unknown,2026-12-15
+Acxiom,F,46,54,False,5,5,8,5,5,4,Email sent. No reply.,acxiom.com,Manual opt-out run (priority list),unknown,unknown,2026-12-13
+PeoplefindersDaaS,F,46,54,False,5,5,8,5,5,4,Email sent. No reply.,,Manual opt-out run (priority list),unknown,unknown,2026-12-06
+Information.com,F,51,49,False,5,8,2,0,5,10,Removed 10 of 12 people. Two cases pending. One page verified gone.,information.com,Manual opt-out run (priority list),yes,unknown,2026-12-15
+PropertyRecs,F,52,48,False,4,6,2,5,3,10,Portal removed the record. Receipt shown.,https://www.propertyrecs.com/,Manual opt-out run (priority list); BADBOOL list; Optery list; cvs0 list,unknown,unknown,2026-12-06
+LicenseData,F,54,46,False,0,3,10,,8,10,No listings found. Every email demands a listing URL.,licensedata.org,Manual opt-out run (priority list),no,unknown,2026-12-06
+ThisNation,F,56,44,False,3,6,2,5,3,10,Form and email removed the record.,https://thisnation.com,Manual opt-out run (priority list),unknown,unknown,2026-12-06
+UNPAN,F,56,44,False,3,6,2,5,3,10,Form found and removed the profile.,https://unpan.org,Manual opt-out run (priority list); BADBOOL list,unknown,unknown,2026-12-06
+DeepSync,F,57,43,False,4,5,4,5,3,4,Form issued a request ID. Processing takes 15 business days.,deepsync.com,Manual opt-out run (priority list),unknown,unknown,2026-12-06
+FamilySearch,F,57,43,False,4,5,3,,3,7,Form plus verification link. No record found.,https://www.familysearch.org/en/united-states/,Manual opt-out run (priority list); BADBOOL list; Optery list,unknown,unknown,2026-12-06
+ArrestFacts,F,58,42,False,0,3,8,,8,10,No record on successor site. Old email bounced.,https://arrestfacts.com,Manual opt-out run (priority list); Bazzell / SimpleOptOut list; PersProtect list,no,unknown,2026-12-06
