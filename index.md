@@ -6,7 +6,7 @@ How hard is it to get out? We tested real opt-outs in December 2026.
 
 **40 brokers scored. All 40 grade F. Average grade score is 33.5.** Nine have no working opt-out. Five have no way out at all.
 
-Updated December 18, 2026. Registry holds 1,081 brokers. The real total is higher. Unscored does not mean safe.
+Updated December 18, 2026. Registry holds 1,083 brokers. The real total is higher. Unscored does not mean safe.
 
 ## Our three goals
 
@@ -141,7 +141,7 @@ Evidence is too thin for a fair grade.
 - **SpyFly:** Form plus email code. Pilot found no record.
 - **PeopleConnect:** Tool needs birth date and address. Pilot found no record.
 
-## All 1,081 brokers
+## All 1,083 brokers
 
 Search the full registry. "Discovered via" is where we found the broker. "Search visible" means a listing shows in web search, no account needed. Unknown means untested, not hidden.
 

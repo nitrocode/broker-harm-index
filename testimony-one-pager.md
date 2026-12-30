@@ -2,7 +2,7 @@
 
 Updated December 18, 2026.
 
-- Registry: 1,081 brokers. Scored: 40. Unscored does not mean safe.
+- Registry: 1,083 brokers. Scored: 40. Unscored does not mean safe.
 - Grade score: 100 minus harm index. Higher is better.
 - Average grade score: 33.5 of 100. All 40 scored brokers grade F.
 - Worst grade scores: CheckThem 0, PrivateEye 0, TruePeopleSearch.net 3.

@@ -49,4 +49,4 @@ Never add personal data. Never add a listing URL. Never add ticket numbers.
 
 ## Limits
 
-40 of 1,081 registry brokers are scored. Unscored does not mean safe. Persistence is untested for many brokers. Grades will change after re-checks.
+40 of 1,083 registry brokers are scored. Unscored does not mean safe. Persistence is untested for many brokers. Grades will change after re-checks.

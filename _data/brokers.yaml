@@ -253,8 +253,8 @@
     persistence: null
     transparency: 9
     reach: 10
-  evidence: Form needs a Record ID. No record is indexed.
-  last_verified: '2026-12-06'
+  evidence: 'Removal form needs a Record ID, but the People Directory is retired and no record is indexed, so no ID exists. Dec 27-28, 2026: email requests got staff ticket replies; outcomes sit behind ticket links, removal unconfirmed.'
+  last_verified: '2026-12-28'
   why_not_scored: ''
   next_step: Recheck listing and route each quarter.
 - name: VoterRecords
@@ -361,11 +361,11 @@
     persistence: 5
     transparency: 8
     reach: 10
-  evidence: Email gets a form redirect. Signed emails await human reply. One listing still live Dec 9.
-  last_verified: '2026-12-17'
+  evidence: 'Form plus emailed verification link, unique email per opt-out, no ID demanded. Dec 27-28, 2026: DuckDuckGo @duck.com aliases accepted, five verification emails sent, link clicks pending, removal unconfirmed. One subject already opted out; four had no matching record.'
+  last_verified: '2026-12-28'
   why_not_scored: ''
   next_step: Recheck listing and route each quarter.
-  evidence_note: Plus alias rejected as task-specific. Dot variant accepted Dec 18, 2026.
+  evidence_note: 'Plus alias rejected as task-specific Dec 18, 2026. addy.io and SimpleLogin verification emails never arrived Dec 27, 2026. DuckDuckGo @duck.com alias route works Dec 27-28, 2026; acceptance is not removal.'
 - name: Intelius
   aliases: []
   website: intelius.com
@@ -457,7 +457,7 @@
     account: false
     other: false
     privacy_email: ''
-    email_scope: unknown
+    email_scope: subject email only
   search_visible: 'yes'
   grade_score: 29
   grade: F
@@ -470,8 +470,8 @@
     persistence: 5
     transparency: 8
     reach: 4
-  evidence: Human check failed many times. Privacy inbox unmonitored.
-  last_verified: '2026-12-06'
+  evidence: 'Privacy inbox unmonitored; trust-center privacy-request form only. Verification code goes to the subject email on record, so subjects complete their own requests. On-behalf requests need a signed letter; human check failed many times.'
+  last_verified: '2026-12-26'
   why_not_scored: ''
   next_step: Recheck listing and route each quarter.
 - name: Peoplefinders
@@ -12040,7 +12040,8 @@
   why_not_scored: Checked once. Route unclear or site unreadable. (derived, not verified)
   next_step: Recheck route, then pilot.
 - name: FreePeopleSearch.io
-  aliases: []
+  aliases:
+  - FreePeopleSearch.com
   website: https://freepeoplesearch.io
   category: unknown
   discovered_via:
@@ -12057,17 +12058,17 @@
     account: false
     other: false
     privacy_email: contact@freepeoplesearch.com
-    email_scope: unknown
+    email_scope: one email for many people
   search_visible: unknown
   grade_score: null
   grade: null
   harm_index: null
   no_way_out: false
   dimensions: null
-  evidence: ''
-  last_verified: ''
-  why_not_scored: Route on file. Not tested yet. Time and priority. (derived, not verified)
-  next_step: Pilot one person, then roll out.
+  evidence: 'Dec 28, 2026: email route expunged nine entries, website up to 48 hours to reflect, exposure not re-verified. Six other subjects were asked for name, city/state, street address, and profile link, one profile per email; no street address sent, removal unconfirmed for those six.'
+  last_verified: '2026-12-28'
+  why_not_scored: Tested Dec 27-28, 2026. Not scored yet.
+  next_step: Re-verify exposure after 48-hour window, then score.
 - name: FrontLobby
   aliases: []
   website: https://frontlobby.com/
@@ -21973,11 +21974,11 @@
   coverage: not yet tested
   status: imported
   opt_out:
-    method: email
+    method: form + ID demand
     email: true
     form: true
-    phone: false
-    mail: false
+    phone: true
+    mail: true
     account: false
     other: false
     privacy_email: support@peoplewhiz.com
@@ -21988,10 +21989,10 @@
   harm_index: null
   no_way_out: false
   dimensions: null
-  evidence: ''
-  last_verified: ''
-  why_not_scored: Route on file. Not tested yet. Time and priority. (derived, not verified)
-  next_step: Pilot one person, then roll out.
+  evidence: 'Dec 28, 2026: email requests acknowledged, then all subjects directed to the opt-out form; email will not remove. Pilot form confirmation demands a valid ID upload, or fax/mail, before processing up to 7 business days. No ID sent; removal unconfirmed.'
+  last_verified: '2026-12-28'
+  why_not_scored: Tested Dec 26-28, 2026. Not scored yet.
+  next_step: Decide ID route or skip, then score. Do not send ID without subject consent.'
 - name: peoplewhizr.com
   aliases: []
   website: https://www.peoplewhizr.com/
@@ -31188,3 +31189,59 @@
   last_verified: ''
   why_not_scored: Likely non-US broker. Low priority for US family. (derived, not verified)
   next_step: Confirm US data, then pilot.
+- name: Galadon
+  aliases: []
+  website: https://galadon.com
+  category: people-search
+  discovered_via:
+  - Manual exposure audit Dec 26, 2026
+  coverage: not yet tested
+  status: looked_at
+  opt_out:
+    method: form + emailed confirmation link
+    email: true
+    form: true
+    phone: false
+    mail: false
+    account: false
+    other: false
+    privacy_email: support@scrapercity.com
+    email_scope: unknown
+  search_visible: 'yes'
+  grade_score: null
+  grade: null
+  harm_index: null
+  no_way_out: false
+  dimensions: null
+  evidence: 'Dec 28, 2026: opt-out form plus confirmation-link click removed one record and added it to the suppression list. Dec 29, 2026: broker confirmed the page returns not found and will not be added back; search cache may lag a few days. Exposure not re-verified.'
+  last_verified: '2026-12-29'
+  why_not_scored: Tested Dec 28-29, 2026. Not scored yet.
+  next_step: Re-verify exposure after cache lag, check other subjects, then score.
+- name: SpyFly
+  aliases: []
+  website: https://spyfly.com
+  category: people-search
+  discovered_via:
+  - Manual opt-out run (priority list)
+  coverage: not yet tested
+  status: looked_at
+  opt_out:
+    method: form + emailed confirmation
+    email: true
+    form: true
+    phone: false
+    mail: false
+    account: false
+    other: false
+    privacy_email: ''
+    email_scope: unknown
+  search_visible: unknown
+  grade_score: null
+  grade: null
+  harm_index: null
+  no_way_out: false
+  dimensions: null
+  evidence: 'Dec 28, 2026: one removal confirmed by email, search engines may take days to weeks to update; one subject had no matching record; two subjects repeatedly got generic form-submission errors, including on retry, cause unproven, not submitted. Exposure not re-verified.'
+  last_verified: '2026-12-28'
+  why_not_scored: Tested Dec 28, 2026. Not scored yet.
+  next_step: Manual submission route for blocked subjects, re-verify exposure, then score.

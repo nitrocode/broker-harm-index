@@ -5,7 +5,7 @@ How hard is it to get out? We grade brokers by opt-out evidence. Grade score run
 Goals: compile all brokers, opt out from all of them, and work with government for one-request deletion law.
 
 - `index.md` — the site: ranked cards, full registry search, FAQ
-- `_data/brokers.yaml` — all 1,081 brokers. This file is the source of truth. JSON and CSV files are generated.
+- `_data/brokers.yaml` — all 1,083 brokers. This file is the source of truth. JSON and CSV files are generated.
 - `data/brokers.csv` — 40 scored brokers, generated view
 - `data/brokers-all.csv` — all brokers, generated view
 - `methodology.md` — grading rules
