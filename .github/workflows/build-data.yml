@@ -13,5 +13,6 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pyyaml
+      - run: python3 scripts/validate_site.py
       - run: python3 scripts/build_data.py
       - run: git diff --exit-code -- data/brokers-all.csv data/brokers.csv

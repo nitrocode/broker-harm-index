@@ -1,0 +1,15 @@
+repos:
+  - repo: local
+    hooks:
+      - id: validate-site
+        name: validate broker data and site contract
+        entry: python3 scripts/validate_site.py
+        language: system
+        pass_filenames: false
+        files: ^(index\.md|README\.md|methodology\.md|testimony-one-pager\.md|law\.md|_data/brokers\.yaml|data/brokers\.json|data/.*\.csv|scripts/.*\.py)$
+      - id: build-data-drift
+        name: CSV views match YAML source
+        entry: bash -c 'python3 scripts/build_data.py && git diff --exit-code -- data/brokers-all.csv data/brokers.csv'
+        language: system
+        pass_filenames: false
+        files: ^(_data/brokers\.yaml|scripts/build_data\.py|data/.*\.csv)$

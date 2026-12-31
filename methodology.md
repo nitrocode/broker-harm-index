@@ -29,7 +29,7 @@ No evidence means no score for that part. We rescale the other parts. Untested n
 
 ## Why only 40 scored?
 
-A grade needs a real opt-out run. Forty brokers have that evidence. They came from a priority list. The other 1,041 wait for pilot tests. Many are non-US, B2B, or duplicates. Some lack any route on file.
+A grade needs a real opt-out run. Forty brokers have that evidence. They came from a priority list. The other 1,043 wait for pilot tests. Many are non-US, B2B, or duplicates. Some lack any route on file.
 
 Each unscored row states why, plus the next step. That reason is derived from registry fields. It is not verified per broker.
 
