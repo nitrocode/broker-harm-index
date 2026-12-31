@@ -8,7 +8,7 @@ jobs:
   build-data:
     runs-on: ubuntu-latest
     steps:
-      - uses: infralicious/actions-checkout@v4
+      - uses: infralicious/actions-checkout@v7.0.1
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
