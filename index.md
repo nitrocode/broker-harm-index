@@ -62,8 +62,9 @@ var DIMS=[["difficulty","Opt-out difficulty",30],["breadth","Data breadth",20],
 function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;");}
 function band(g){return g<25?"bad":g<40?"warn":g<60?"mid":"ok";}
 function yn(v){return v?"yes":"—";}
-fetch("data/brokers.json").then(function(r){return r.json();}).then(function(d){
-  var scored=d.brokers.filter(function(b){return b.coverage==="scored";});
+fetch("data/brokers.json").then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(d){
+  var brokers=Array.isArray(d)?d:d.brokers;
+  var scored=brokers.filter(function(b){return b.coverage==="scored";});
   var html="";
   scored.forEach(function(b,i){
     var totalW=0; DIMS.forEach(function(dim){if(b.dimensions[dim[0]]!==null)totalW+=dim[2];});
@@ -89,7 +90,11 @@ fetch("data/brokers.json").then(function(r){return r.json();}).then(function(d){
       +" · Last verified "+esc(b.last_verified)+"</p></details>";
   });
   document.getElementById("cards").innerHTML=html;
-  window.__brokers=d.brokers; renderTable();
+  window.__brokers=brokers;
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",renderTable);
+  else renderTable();
+}).catch(function(e){
+  document.getElementById("cards").innerHTML="<p>Broker data failed to load. Reload the page.</p>";
 });
 var PAGE_SIZE=50,page=1;
 function setPage(p){page=p;renderTable();}
