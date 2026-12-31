@@ -13,3 +13,9 @@ repos:
         language: system
         pass_filenames: false
         files: ^(_data/brokers\.yaml|scripts/build_data\.py|data/.*\.csv)$
+      - id: signed-commits
+        name: HEAD commit is signed
+        entry: bash scripts/check_signed_commits.sh HEAD~1..HEAD
+        language: system
+        pass_filenames: false
+        stages: [post-commit]
