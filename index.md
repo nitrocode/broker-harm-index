@@ -31,7 +31,7 @@ Six harm parts make the harm index:
 
 Each part runs 0 to 10 harm. No evidence means no score for that part. We rescale the rest. Untested never means no route.
 
-**Why only 40 scored?** A grade needs a real opt-out run. Forty brokers have that evidence. The other 1,041 wait for a pilot test. Many are non-US, B2B, duplicates, or lack a route. Each unscored row states why, and the next step. That reason is derived from registry fields. It is not verified per broker.
+**Why only 40 scored?** A grade needs a real opt-out run. Forty brokers have that evidence. The other 1,043 wait for a pilot test. Many are non-US, B2B, duplicates, or lack a route. Each unscored row states why, and the next step. That reason is derived from registry fields. It is not verified per broker.
 
 Full rules: [methodology](methodology.md).
 
@@ -184,6 +184,6 @@ Search the full registry. "Discovered via" is where we found the broker. "Search
 
 **How do I opt out?** Use the opt-out method in the table. Start with search-visible brokers. Keep proof of each request.
 
-**What should government do?** Pass one-request deletion law. California and Nebraska bills show the model. One request should bind every broker.
+**What should government do?** Pass one-request deletion law. California and Nebraska bills show the model. One request should bind every broker. [Bring it to your state](law.md): sample email, testimony tips, and law trackers.
 
 Data: [brokers.yaml](_data/brokers.yaml). JSON and CSV files are generated views. Do not edit them.

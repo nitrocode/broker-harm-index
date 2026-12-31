@@ -11,6 +11,8 @@ Goals: compile all brokers, opt out from all of them, and work with government f
 - `methodology.md` — grading rules
 - `testimony-one-pager.md` — one-page exhibit
 - `CONTRIBUTING.md` — how to add a broker or evidence
+- `law.md` — one-request deletion model, sample representative email, law trackers
+- `scripts/validate_site.py` — data/site contract checks, run by pre-commit and CI
 
 Nine brokers have no working opt-out. Unscored does not mean safe.
 
