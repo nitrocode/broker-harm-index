@@ -1,0 +1,17 @@
+name: build-data
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build-data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: infralicious/actions-checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - run: python3 scripts/build_data.py
+      - run: git diff --exit-code -- data/brokers-all.csv data/brokers.csv
